@@ -1,4 +1,15 @@
-# 📘 SOLID Principles in PHP
+<div align="center">
+
+# php-solid-principles
+
+SOLID principles in PHP, with runnable examples for each principle in a payment system.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+
+</div>
+
+---
 
 This repository demonstrates the **SOLID principles** using real-world **Payment System** examples in PHP.  
 Each principle contains both a **bad example (violation)** and a **good example (refactored)**, along with a `README.md` explaining the principle.
